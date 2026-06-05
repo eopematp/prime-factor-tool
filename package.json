@@ -1,0 +1,14 @@
+{
+  "name": "prime-factor-tool",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Primality and factorization CLI for small integers.",
+  "author": "eopematp",
+  "license": "MIT",
+  "scripts": {
+    "check": "node --experimental-strip-types --check src/main.ts && node --experimental-strip-types --check src/prime.ts",
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "start": "node --experimental-strip-types src/main.ts"
+  }
+}
